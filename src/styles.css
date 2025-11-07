@@ -1,0 +1,9 @@
+body { font-family: Inter, system-ui, Arial, sans-serif; background: #f5f8fb; margin:0; }
+.app-wrap { max-width:1200px; margin:24px auto; padding:16px; }
+.header { display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; }
+.header h1 { margin:0; color:#1e40af; }
+.card { background:#fff; padding:20px; border-radius:12px; box-shadow: 0 6px 18px rgba(2,6,23,0.06); }
+.tab-row { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px; }
+.text-box { width:100%; min-height:140px; padding:12px; border-radius:8px; border:1px solid #e6eef9; font-family:monospace; }
+.log-box { width:100%; min-height:140px; padding:12px; border-radius:8px; border:1px solid #e6eef9; background:#fbfdff; font-family:monospace; color:#6b7280; }
+.footer { text-align:center; color:#6b7280; margin-top:14px; }
